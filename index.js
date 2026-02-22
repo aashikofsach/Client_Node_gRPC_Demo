@@ -32,6 +32,16 @@ client.ListTodos({}, (err, todos)=> {
   if(!err)
   {
     console.log(todos)
+    client.createTodo({id : 3 , name : "jai shree sham", content : "Thanks Universe"}, (err , todo)=>{
+      if(!err)
+      {
+        console.log("created a new todo");
+      }
+      else
+      {
+        console.log(err);
+      }
+    })
   }
   console.log("client se phir call",todos)
 })
